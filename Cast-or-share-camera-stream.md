@@ -49,7 +49,7 @@ https://myhass.duckdns.org/webrtc/embed?url=574431685536234599147060709703166542
 
 The page will be accessible from anywhere without a login and password to Home Assistant! You can specify either a random or a permanent `link_id`.
 
-By default this page can be opened only one time and will stop opening in a minute after creation. That way you can use it securely in any notification service without worrying that your private data will be leaked somewhere. But remember, the link has the public address of your Home Assistant. Also with WebRTC the viewer can get your real IP address, even if you use NabuCasa or a similar service.
+By default this page can be opened only one time and will stop opening in a minute after creation. So you can use it securely in any notification service without worrying that your private data will be leaked somewhere. But remember, the link has the public address to your Home Assistant. Also with WebRTC the viewer can get your real IP address, even if you use NabuCasa or a similar service.
 
 ```yaml
 script:
