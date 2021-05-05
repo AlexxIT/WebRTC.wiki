@@ -94,6 +94,7 @@ script:
 
 ```yaml
 type: 'custom:webrtc-camera'
+entity: ...
 ptz:
   service: script.camera_ptz
   data_left:
