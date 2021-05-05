@@ -1,0 +1,107 @@
+# Sonoff
+
+[Integration](https://github.com/AlexxIT/SonoffLAN)
+
+```yaml
+type: 'custom:webrtc-camera'
+entity: ...
+ptz:  # optional PTZ controls
+  opacity: 0.4  # optional default contols opacity
+  service: sonoff.send_command  # service for control PTZ (check Hass docs to your camera)
+  data_left:  # service data for each direction
+    device: '048123'
+    cmd: left
+  data_right:
+    device: '048123'
+    cmd: right
+  data_up:
+    device: '048123'
+    cmd: up
+  data_down:
+    device: '048123'
+    cmd: down
+```
+
+# ONVIF
+
+[Integration](https://www.home-assistant.io/integrations/onvif/)
+
+```yaml
+type: 'custom:webrtc-camera'
+entity: ...
+ptz:
+  service: onvif.ptz
+  data_left:
+    entity_id: ...
+    pan: LEFT
+  data_right:
+    entity_id: ...
+    pan: RIGHT
+  data_up:
+    entity_id: ...
+    tilt: UP
+  data_down:
+    entity_id: ...
+    tilt: DOWN
+  data_zoom_in: # optional, for zoom increase
+    entity_id: ...
+    zoom: ZOOM_IN
+  data_zoom_out: # optional, for zoom decrease
+    entity_id: ...
+    zoom: ZOOM_OUT
+```
+
+# Xiaomi Dafang (with hack)
+
+[hack](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks)
+
+```yaml
+type: 'custom:webrtc-camera'
+entity: ...
+ptz:
+  service: mqtt.publish
+  data_left:
+    topic: myhome/dafang/motors/horizontal/set
+    payload: left
+  data_right:
+    topic: myhome/dafang/motors/horizontal/set
+    payload: right
+  data_up:
+    topic: myhome/dafang/motors/vertical/set
+    payload: up
+  data_down:
+    topic: myhome/dafang/motors/vertical/set
+    payload: down
+```
+
+# Custom
+
+**configuration.yaml**
+
+```yaml
+script:
+  camera_ptz:
+    sequence:
+      - service: rest_command.camera_ptz_start
+        data:
+          param: "{{ direction }}"
+      - service: rest_command.camera_ptz_stop
+        data:
+          param: "{{ direction }}"
+```
+
+**card**
+
+```yaml
+type: 'custom:webrtc-camera'
+ptz:
+  service: script.camera_ptz
+  data_left:
+    direction: directionleft
+  data_right:
+    direction: directionright
+  data_up:
+    direction: directionup
+  data_down:
+    direction: directiondown
+```
