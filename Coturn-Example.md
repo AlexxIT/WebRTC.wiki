@@ -1,5 +1,7 @@
 **docker-compose.yml**
 
+Change `volumes` to your location.
+
 ```yaml
 version: '3.1'
 services:
@@ -12,6 +14,8 @@ services:
 ```
 
 **coturn.conf**
+
+Change `realm`, `external-ip` and `user`.
 
 ```
 # TURN server name and realm
