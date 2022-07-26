@@ -108,6 +108,10 @@ ptz:
     move_mode: ContinuousMove
 ```
 
+# Ezviz PTZ
+
+Check [this issue](https://github.com/AlexxIT/WebRTC/issues/329)
+
 # Custom
 
 **configuration.yaml**
