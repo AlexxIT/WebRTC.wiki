@@ -108,6 +108,10 @@ ptz:
     move_mode: ContinuousMove
 ```
 
+## Eufy
+
+Check [this issue](https://github.com/AlexxIT/WebRTC/issues/217)
+
 ## Ezviz PTZ
 
 Check [this issue](https://github.com/AlexxIT/WebRTC/issues/329)
