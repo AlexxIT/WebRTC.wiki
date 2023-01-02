@@ -1,4 +1,4 @@
-# Sonoff
+## Sonoff
 
 [Integration](https://github.com/AlexxIT/SonoffLAN)
 
@@ -22,7 +22,7 @@ ptz:  # optional PTZ controls
     cmd: down
 ```
 
-# ONVIF
+## ONVIF
 
 [Integration](https://www.home-assistant.io/integrations/onvif/)
 
@@ -51,7 +51,7 @@ ptz:
     zoom: ZOOM_OUT
 ```
 
-# Xiaomi Dafang (with hack)
+## Xiaomi Dafang (with hack)
 
 [hack](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks)
 
@@ -74,7 +74,7 @@ ptz:
     payload: down
 ```
 
-# Reolink E1 Zoom
+## Reolink E1 Zoom
 
 ```
 type: custom:webrtc-camera
@@ -108,11 +108,15 @@ ptz:
     move_mode: ContinuousMove
 ```
 
-# Ezviz PTZ
+## Ezviz PTZ
 
 Check [this issue](https://github.com/AlexxIT/WebRTC/issues/329)
 
-# Custom
+## Imou
+
+Check [this issue](https://github.com/AlexxIT/WebRTC/issues/359)
+
+## Custom
 
 **configuration.yaml**
 
