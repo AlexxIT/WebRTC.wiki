@@ -36,7 +36,9 @@ script:
         entity_id: media_player.mibox4  # change to you chromecast media player
         data:
           # url: rtsp://rtsp:12345678@192.168.1.123:554/av_stream/ch0
-          entity: camera.sonoff  # you can use camera entity_id or url 
+          entity: camera.sonoff  # you can use camera entity_id or url
+          extra:  # optional settings for custom card (like in readme)
+            mode: webrtc,mse
 ```
 
 # HTML page
