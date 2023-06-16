@@ -108,6 +108,10 @@ ptz:
     move_mode: ContinuousMove
 ```
 
+## ICSee/DVR-IP/NetSurveillance/Sofia
+
+Check [this issue](https://github.com/AlexxIT/WebRTC/issues/495)
+
 ## Eufy
 
 Check [this issue](https://github.com/AlexxIT/WebRTC/issues/217)
