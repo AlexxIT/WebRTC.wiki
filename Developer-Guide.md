@@ -2,7 +2,7 @@
 
 Example: Windows + PyCharm + ESLing
 
-1. Install NodeJS: `C:\Node1816\`
+1. Install NodeJS: `C:\Node2005\`
 
 2. Install `eslint` globally
 
@@ -11,7 +11,7 @@ npm install -g eslint
 npm install -g eslint-plugin-html
 ```
 
-3. Set env `NODE_PATH=c:\Node1816\node_modules\`
+3. Set env `NODE_PATH=c:\Node2005\node_modules\`
 
 4. Setup PyCharm: **[x] Manual ESLint configuration**: `C:\Node1816\node_modules\eslint`
 
