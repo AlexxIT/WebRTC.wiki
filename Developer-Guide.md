@@ -1,6 +1,6 @@
 ## PyCharm ESLint
 
-Example: Windows + PyCharm + ESLing
+Example: Windows + PyCharm + ESLint
 
 1. Install NodeJS: `C:\Node2005\`
 
