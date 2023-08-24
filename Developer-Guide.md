@@ -13,7 +13,7 @@ npm install -g eslint-plugin-html
 
 3. Set env `NODE_PATH=c:\Node2005\node_modules\`
 
-4. Setup PyCharm: **[x] Manual ESLint configuration**: `C:\Node1816\node_modules\eslint`
+4. Setup PyCharm: **[x] Manual ESLint configuration**: `C:\Node2005\node_modules\eslint`
 
 5. Add `package.json` to root of your project
 
