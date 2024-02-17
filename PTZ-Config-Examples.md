@@ -110,7 +110,7 @@ ptz:
 
 ## Roborock
 
-Integration - https://github.com/humbertogontijo/homeassistant-roborock
+[Integration](https://github.com/humbertogontijo/homeassistant-roborock)
 
 ```yaml
 ptz:
