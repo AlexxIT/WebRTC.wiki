@@ -108,6 +108,35 @@ ptz:
     move_mode: ContinuousMove
 ```
 
+## Roborock
+
+Integration - https://github.com/humbertogontijo/homeassistant-roborock
+
+```yaml
+ptz:
+  service: roborock.vacuum_remote_control_move
+  data_left:
+    duration: 0
+    rotation: 30
+    velocity: 0
+    entity_id: vacuum.tank
+  data_right:
+    duration: 0
+    rotation: -30
+    velocity: 0
+    entity_id: vacuum.tank
+  data_up:
+    duration: 1000
+    rotation: 0
+    velocity: 0.29
+    entity_id: vacuum.tank
+  data_down:
+    duration: 1000
+    rotation: 0
+    velocity: -0.29
+    entity_id: vacuum.tank
+```
+
 ## ICSee/DVR-IP/NetSurveillance/Sofia
 
 Check [this issue](https://github.com/AlexxIT/WebRTC/issues/495)
