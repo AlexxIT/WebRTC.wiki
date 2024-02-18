@@ -137,6 +137,28 @@ ptz:
     entity_id: vacuum.tank
 ```
 
+## Tapo
+
+[Integration](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control)
+
+```yaml
+type: custom:webrtc-camera
+streams:
+  - entity: camera.cameraname_hd_stream
+    mode: webrtc
+muted: true
+ptz:
+  service: button.press
+  data_left:
+    entity_id: button.cameraname_move_left
+  data_right:
+    entity_id: button.cameraname_move_right
+  data_up:
+    entity_id: button.cameraname_move_up
+  data_down:
+    entity_id: button.cameraname_move_down
+```
+
 ## ICSee/DVR-IP/NetSurveillance/Sofia
 
 Check [this issue](https://github.com/AlexxIT/WebRTC/issues/495)
