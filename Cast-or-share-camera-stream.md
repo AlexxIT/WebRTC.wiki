@@ -46,7 +46,7 @@ script:
 Component also provide `webrtc.create_link` service. The service will create a link to a special web page:
 
 ```
-https://myhass.duckdns.org/webrtc/embed?url=5744316855362345991470607097031665424279
+https://myhass.duckdns.org/webrtc/embed?url=0744316855362345991470607097031665424279
 ```
 
 The page will be accessible from anywhere without a login and password to Home Assistant! You can specify either a random or a permanent `link_id`.
@@ -59,7 +59,7 @@ script:
     alias: Create temporary camera link
     sequence:
       - variables:
-          link_id: "{% for _ in range(40) %}{{ range(10)|random }}{% endfor %}"
+          link_id: "0{% for _ in range(39) %}{{ range(10)|random }}{% endfor %}"
 
       - service: webrtc.create_link
         data:
