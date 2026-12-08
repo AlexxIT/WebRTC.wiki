@@ -1,7 +1,6 @@
 ## Sonoff
 
 [Integration](https://github.com/AlexxIT/SonoffLAN)
-
 ```yaml
 type: 'custom:webrtc-camera'
 entity: ...
@@ -21,35 +20,46 @@ ptz:  # optional PTZ controls
     device: '048123'
     cmd: down
 ```
-
 ## ONVIF
 
 [Integration](https://www.home-assistant.io/integrations/onvif/)
 
 ```yaml
-type: 'custom:webrtc-camera'
-entity: ...
+type: custom:webrtc-camera
+entity: camera.my_camera
 ptz:
   service: onvif.ptz
   data_left:
-    entity_id: ...
+    entity_id: camera.my_camera
     pan: LEFT
+    speed: 1
   data_right:
-    entity_id: ...
+    entity_id: camera.my_camera
     pan: RIGHT
+    speed: 1
   data_up:
-    entity_id: ...
+    entity_id: camera.my_camera
     tilt: UP
+    speed: 1
   data_down:
-    entity_id: ...
+    entity_id: camera.my_camera
     tilt: DOWN
-  data_zoom_in: # optional, for zoom increase
-    entity_id: ...
+    speed: 1
+  data_zoom_in:
+    entity_id: camera.my_camera
     zoom: ZOOM_IN
-  data_zoom_out: # optional, for zoom decrease
-    entity_id: ...
+    speed: 1
+  data_zoom_out:
+    entity_id: camera.my_camera
     zoom: ZOOM_OUT
+    speed: 1
+  data_home:
+    entity_id: camera.my_camera
+    move_mode: GotoPreset
+    preset: "1"
 ```
+
+The `speed` parameter can be adjusted between 0 and 1. Zoom and preset controls are optional and depend on camera capabilities. Replace `"1"` with your camera's preset token.
 
 ## Xiaomi Dafang (with hack)
 
@@ -73,9 +83,7 @@ ptz:
     topic: myhome/dafang/motors/vertical/set
     payload: down
 ```
-
 ## Reolink E1 Zoom
-
 ```
 type: custom:webrtc-camera
 entity: camera.reolink_e1_zoom_profile000_mainstream
@@ -107,11 +115,9 @@ ptz:
     zoom: ZOOM_OUT
     move_mode: ContinuousMove
 ```
-
 ## Roborock
 
 [Integration](https://github.com/humbertogontijo/homeassistant-roborock)
-
 ```yaml
 ptz:
   service: roborock.vacuum_remote_control_move
@@ -136,7 +142,6 @@ ptz:
     velocity: -0.29
     entity_id: vacuum.tank
 ```
-
 ## Tapo
 
 [Integration](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control)
@@ -158,7 +163,6 @@ ptz:
   data_down:
     entity_id: button.cameraname_move_down
 ```
-
 ## ICSee/DVR-IP/NetSurveillance/Sofia
 
 Check [this issue](https://github.com/AlexxIT/WebRTC/issues/495)
@@ -174,7 +178,6 @@ Check [this issue](https://github.com/AlexxIT/WebRTC/issues/329)
 ## Imou
 
 Check [this issue](https://github.com/AlexxIT/WebRTC/issues/359)
-
 ## Custom
 
 **configuration.yaml**
@@ -192,7 +195,6 @@ script:
 ```
 
 **card**
-
 ```yaml
 type: 'custom:webrtc-camera'
 entity: ...
