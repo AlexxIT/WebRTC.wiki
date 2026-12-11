@@ -209,3 +209,24 @@ ptz:
   data_down:
     direction: directiondown
 ```
+
+## Aqara G3
+
+[Integration via Node-RED](https://github.com/sdavides/AqaraPOST-Homeassistant)
+
+```yaml
+type: custom:webrtc-camera
+url: aqara_g3
+ptz:
+  service: button.press
+  data_left:
+    entity_id: button.camera_g3_ptz_left
+  data_right:
+    entity_id: button.camera_g3_ptz_right
+  data_up:
+    entity_id: button.camera_g3_ptz_up
+  data_down:
+    entity_id: button.camera_g3_ptz_down
+```
+
+Adjust the stream name and button entity IDs to match your configuration.
